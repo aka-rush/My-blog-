@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#203b31">
+    <meta name="description" content="Poetry and prose by RUSATIRA SHALOM, gathered in a quiet reading room.">
+    <title>Quiet Pages — Literature by RUSATIRA SHALOM</title>
+    <link rel="stylesheet" href="styles.css?v=3">
+    <script src="works.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="footer.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Quiet Pages home">
+        <span class="wordmark-icon" aria-hidden="true">Q</span>
+        <span>quiet pages</span>
+      </a>
+      <a class="header-link" href="#collection">The collection <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> The writing of RUSATIRA SHALOM</p>
+          <h1 id="hero-title">A life between<br><em>lines.</em></h1>
+          <p class="hero-description">Poems and prose for the things we carry, the people we become, and the stories only words can hold.</p>
+          <a class="primary-link" href="#collection">Enter the reading room <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="hero-note" aria-label="About the collection">
+          <span class="note-index" aria-hidden="true">01 / 10</span>
+          <span class="note-mark" aria-hidden="true">“</span>
+          <p>Some stories arrive in a breath. Others ask you to stay awhile.</p>
+          <span class="note-caption">Poetry · Prose · Elsewhen</span>
+        </aside>
+        <span class="hero-decoration" aria-hidden="true"></span>
+      </section>
+
+      <section class="collection" id="collection" aria-labelledby="collection-title">
+        <div class="collection-heading">
+          <div>
+            <p class="eyebrow">A personal library</p>
+            <h2 id="collection-title">The written works<span class="heading-period">.</span></h2>
+          </div>
+          <p class="collection-intro">Choose a work. Find a quiet moment.</p>
+        </div>
+
+        <div class="collection-tools">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Search works by title</span>
+            <input id="work-search" type="search" placeholder="Search the library..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <p class="work-count" id="work-count" aria-live="polite"></p>
+        </div>
+
+        <div class="collection-filters" role="group" aria-label="Filter literary works">
+          <button class="filter-chip" type="button" data-filter="all" aria-pressed="true">All works</button>
+          <button class="filter-chip" type="button" data-filter="poetry" aria-pressed="false">Poetry</button>
+          <button class="filter-chip" type="button" data-filter="novella" aria-pressed="false">Novella</button>
+        </div>
+
+        <div class="work-grid" id="work-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No works match. Try another search or filter.</p>
+      </section>
+
+      <section class="closing-note" aria-label="Closing note">
+        <span aria-hidden="true">✳</span>
+        <p>Made to be read slowly. Always room for another story.</p>
+      </section>
+    </main>
+
+    <div class="footer-area">
+      <section class="footer-invite" aria-labelledby="footer-invite-title">
+        <div class="footer-invite-copy">
+          <p class="eyebrow">A quiet place to begin</p>
+          <h2 id="footer-invite-title">Find a line<br>that stays with you.</h2>
+          <p>Poetry and prose by RUSATIRA SHALOM.</p>
+        </div>
+        <a class="footer-cta-link" href="#collection">Explore the collection <span aria-hidden="true">→</span></a>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="wordmark footer-wordmark" href="#home">
+              <span class="wordmark-icon" aria-hidden="true">Q</span>
+              <span>quiet pages</span>
+            </a>
+            <p>A growing home for poetry, prose, and the stories in between.</p>
+          </div>
+
+          <nav class="footer-column" aria-label="Explore the collection">
+            <h2>Explore</h2>
+            <a href="#collection">All works</a>
+            <a href="index.html?type=poetry#collection">Poetry</a>
+            <a href="index.html?type=novella#collection">Novella</a>
+          </nav>
+
+          <nav class="footer-column" aria-label="Selected works">
+            <h2>Read next</h2>
+            <div class="footer-link-list" id="footer-works"></div>
+            <a href="#collection">View the full collection</a>
+          </nav>
+
+          <div class="footer-column footer-about">
+            <h2>About</h2>
+            <p>Original writing by RUSATIRA SHALOM, gathered in one reading room.</p>
+            <a href="https://github.com/aka-rush/my-blog-" target="_blank" rel="noopener noreferrer">Quiet Pages on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <time data-copyright-year>2026</time> RUSATIRA SHALOM · Quiet Pages</p>
+          <p>Poetry · Prose · Elsewhen</p>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
